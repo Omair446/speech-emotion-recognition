@@ -1,0 +1,10 @@
+torch>=2.1
+transformers>=4.40
+numpy
+soundfile
+librosa
+pyarrow
+gradio>=6.0
+onnx
+onnxruntime
+imageio-ffmpeg
